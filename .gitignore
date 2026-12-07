@@ -1,0 +1,16 @@
+# Large archives & generated split CSVs (exceed GitHub 100MB limit)
+*.zip
+data/splits/*.csv
+
+# Model checkpoints, caches, and runtime outputs
+models/
+cache/
+predictions/
+results/
+
+# Python & environment
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/

@@ -1,0 +1,210 @@
+{
+  "archive_name": "Bộ dữ liệu nghiên cứu phân loại xu hướng.zip",
+  "archive_entries": [
+    {
+      "filename": "Bộ dữ liệu nghiên cứu phân loại xu hướng/",
+      "size_bytes": 0
+    },
+    {
+      "filename": "Bộ dữ liệu nghiên cứu phân loại xu hướng/basic_view_pn.csv",
+      "size_bytes": 608627296
+    },
+    {
+      "filename": "Bộ dữ liệu nghiên cứu phân loại xu hướng/FCMF_weights.zip",
+      "size_bytes": 1602754729
+    },
+    {
+      "filename": "Bộ dữ liệu nghiên cứu phân loại xu hướng/img_yt.zip",
+      "size_bytes": 9929467159
+    },
+    {
+      "filename": "Bộ dữ liệu nghiên cứu phân loại xu hướng/SMTPD-main.zip",
+      "size_bytes": 346574
+    },
+    {
+      "filename": "Bộ dữ liệu nghiên cứu phân loại xu hướng/test_allmetadata_json.zip",
+      "size_bytes": 41000682
+    },
+    {
+      "filename": "Bộ dữ liệu nghiên cứu phân loại xu hướng/test_img_filepath.txt",
+      "size_bytes": 4727537
+    },
+    {
+      "filename": "Bộ dữ liệu nghiên cứu phân loại xu hướng/train_allmetadata_json.zip",
+      "size_bytes": 71506049
+    },
+    {
+      "filename": "Bộ dữ liệu nghiên cứu phân loại xu hướng/train_img_filepath.txt",
+      "size_bytes": 8213907
+    }
+  ],
+  "seed": 42,
+  "split_ratio": "80/10/10",
+  "split_reason": "Archive contains no pre-made labeled train/val/test split across all labeled data (SMTPD has raw CSV only; SMPD test_allmetadata_json.zip has no ground-truth labels).",
+  "labels": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "label_discretization": "Per-source tertiles (low <= q33.33 < medium <= q66.67 < high) fitted strictly on train split",
+  "train_tertile_thresholds": {
+    "smpd": [
+      5.21,
+      7.33
+    ],
+    "smtpd": [
+      3.296256740581337,
+      7.939405275661741
+    ]
+  },
+  "columns": [
+    "id",
+    "source",
+    "aspect",
+    "text",
+    "raw_score",
+    "gold"
+  ],
+  "total_labeled_samples": 587774,
+  "language_script_distribution": {
+    "en/latin/other": 403292,
+    "zh": 108197,
+    "ko": 37314,
+    "ru": 34178,
+    "vi": 3174,
+    "ja": 1619
+  },
+  "splits": {
+    "train": {
+      "rows": 470219,
+      "label_counts": {
+        "low": 156935,
+        "medium": 156780,
+        "high": 156504
+      },
+      "source_counts": {
+        "smpd": 244490,
+        "smtpd": 225729
+      }
+    },
+    "val": {
+      "rows": 58777,
+      "label_counts": {
+        "medium": 19598,
+        "high": 19590,
+        "low": 19589
+      },
+      "source_counts": {
+        "smpd": 30546,
+        "smtpd": 28231
+      }
+    },
+    "test": {
+      "rows": 58778,
+      "label_counts": {
+        "medium": 19625,
+        "low": 19607,
+        "high": 19546
+      },
+      "source_counts": {
+        "smpd": 30577,
+        "smtpd": 28201
+      }
+    }
+  },
+  "aspect_total_counts": {
+    "People Blogs": 92942,
+    "Travel&Active&Sports": 66469,
+    "Entertainment": 63120,
+    "Holiday&Celebrations": 54751,
+    "Fashion": 49282,
+    "Gaming": 47839,
+    "News Politics": 32521,
+    "Social&People": 23351,
+    "Whether&Season": 20292,
+    "Animal": 19992,
+    "Food": 16727,
+    "Music": 16503,
+    "Education": 16050,
+    "Urban": 15272,
+    "Howto Style": 9805,
+    "Sports": 8195,
+    "Film Animation": 5625,
+    "Electronics": 5613,
+    "Family": 4274,
+    "Nonprofits Activism": 3652,
+    "Travel Events": 3533,
+    "Science Technology": 3335,
+    "Comedy": 3319,
+    "Autos Vehicles": 2851,
+    "Pets Animals": 2461
+  },
+  "sources": {
+    "smtpd": {
+      "member": "Bộ dữ liệu nghiên cứu phân loại xu hướng/basic_view_pn.csv",
+      "raw_rows": 282481,
+      "dedup_unique_rows": 282161,
+      "duplicate_video_ids_removed": 320,
+      "target_definition": "Mean of Day 1..Day 30 log-popularity scores",
+      "raw_score_summary": {
+        "min": 0.0,
+        "q33": 3.2972781099200574,
+        "median": 5.7505623290506,
+        "q67": 7.941042038867758,
+        "max": 22.755618756069474
+      },
+      "aspect_counts": {
+        "People Blogs": 92942,
+        "Gaming": 47839,
+        "Entertainment": 33530,
+        "News Politics": 32521,
+        "Music": 16503,
+        "Education": 16050,
+        "Howto Style": 9805,
+        "Sports": 8195,
+        "Film Animation": 5625,
+        "Nonprofits Activism": 3652,
+        "Travel Events": 3533,
+        "Science Technology": 3335,
+        "Comedy": 3319,
+        "Autos Vehicles": 2851,
+        "Pets Animals": 2461
+      }
+    },
+    "smpd": {
+      "member": "Bộ dữ liệu nghiên cứu phân loại xu hướng/train_allmetadata_json.zip",
+      "labeled_rows": 305613,
+      "unique_ids": 305613,
+      "unlabeled_test_member": "Bộ dữ liệu nghiên cứu phân loại xu hướng/test_allmetadata_json.zip",
+      "unlabeled_test_rows": 180581,
+      "unlabeled_test_has_labels": false,
+      "target_definition": "SMPD popularity score from train_label.txt",
+      "raw_score_summary": {
+        "min": 1.0,
+        "q33": 5.21,
+        "median": 6.23,
+        "q67": 7.33,
+        "max": 16.56
+      },
+      "aspect_counts": {
+        "Travel&Active&Sports": 66469,
+        "Holiday&Celebrations": 54751,
+        "Fashion": 49282,
+        "Entertainment": 29590,
+        "Social&People": 23351,
+        "Whether&Season": 20292,
+        "Animal": 19992,
+        "Food": 16727,
+        "Urban": 15272,
+        "Electronics": 5613,
+        "Family": 4274
+      }
+    }
+  },
+  "fewshot_examples_count": 5,
+  "fewshot_label_counts": {
+    "high": 2,
+    "medium": 2,
+    "low": 1
+  }
+}

@@ -1,0 +1,14 @@
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+torch>=2.1.0
+transformers>=4.40.0
+tqdm>=4.66.0
+openai>=1.40.0
+google-genai>=0.3.0
+python-dotenv>=1.0.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+# Optional (only needed when running --model-name vinai/phobert-base-v2 on Vietnamese text):
+# underthesea>=6.8.0
